@@ -1,0 +1,7 @@
+openai
+tiktoken
+python-dotenv
+numpy
+pandas
+faiss-cpu
+pandas
